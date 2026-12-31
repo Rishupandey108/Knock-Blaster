@@ -89,7 +89,7 @@ function setupAudio() {
             if(!gameActive) return;
             analyser.getByteFrequencyData(data);
             let volume = data.slice(10).reduce((a, b) => a + b) / (data.length - 10);
-            knockFlash.style.width = Math.min(volume * 2, 100) + "%";
+            knockFlash.style.width = Math.min(volume * 1.5, 100) + "%";
             
             if (volume > 55 && !isCoolingDown) { 
                 bullets.push({ x: 100, y: gunY, vx: 22 });
